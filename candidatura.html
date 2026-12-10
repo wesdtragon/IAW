@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Candidaturas al Consejo Escolar</title>
+</head>
+<body>
+    <h1>Presentación de candidatura</h1>
+
+    <form method="post" action="validar.php">
+
+        <p><label>Nombre completo: <input type="text" name="nombre"></label></p>
+        <p><label>DNI o NIE: <input type="text" name="dni"></label></p>
+
+        <p>Sector al que representa:<br>
+            <label><input type="radio" name="sector" value="alumnos"> Alumnado</label>
+            <label><input type="radio" name="sector" value="padres"> Padres y madres</label>
+            <label><input type="radio" name="sector" value="profesores"> Profesorado</label>
+        </p>
+
+        <p>Curso (alumnado) o departamento (profesorado):
+            <select name="detalle">
+                <option value="">-- Elige --</option>
+                <option value="1ESO">1.º ESO</option>
+                <option value="2ESO">2.º ESO</option>
+                <option value="3ESO">3.º ESO</option>
+                <option value="4ESO">4.º ESO</option>
+                <option value="1BACH">1.º Bachillerato</option>
+                <option value="2BACH">2.º Bachillerato</option>
+                <option value="informatica">Informática</option>
+                <option value="matematicas">Matemáticas</option>
+                <option value="lengua">Lengua</option>
+                <option value="idiomas">Idiomas</option>
+                <option value="ciencias">Ciencias</option>
+            </select>
+        </p>
+
+        <p><button type="submit">Presentar candidatura</button></p>
+    </form>
+</body>
+</html>
