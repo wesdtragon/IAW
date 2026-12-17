@@ -1,3 +1,7 @@
 Ana Ruiz;12345678Z;alumnos;2ESO;2026-12-17 10:27:31
 Luis Gil;X1234567L;padres;;2026-12-17 10:27:31
 Marta Sanz;87654321X;profesores;informatica;2026-12-17 10:27:31
+Pablo Núñez;11111111H;alumnos;4ESO;2026-12-10 10:41:20 
+Lucía Prieto;22222222J;profesores;lengua;2026-12-10 10:44:09 
+Carlos Vega;Y1234567X;alumnos;1BACH;2026-12-10 10:50:33 
+Elena Martín;33333333P;padres;;2026-12-10 10:52:58
