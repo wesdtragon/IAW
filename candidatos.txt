@@ -1,0 +1,3 @@
+Ana Ruiz;12345678Z;alumnos;2ESO;2026-12-17 10:27:31
+Luis Gil;X1234567L;padres;;2026-12-17 10:27:31
+Marta Sanz;87654321X;profesores;informatica;2026-12-17 10:27:31
