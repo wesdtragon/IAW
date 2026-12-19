@@ -3,6 +3,7 @@ require "funciones1.php";
 require "funciones2.php";
 $candidatos = cargarCandidatos("candidatos.txt");
 ?>
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
