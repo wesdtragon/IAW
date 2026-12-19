@@ -1,4 +1,5 @@
 <?php
+#Comprueba que el texto no está vacío y que todos sus caracteres son dígitos. Devuelve true o false. No usa is_numeric sobre el texto entero porque aceptaría 3.5, -5 o 1e3
 function soloDigitos($texto){
     if ($texto === "") {
         return false;
@@ -10,7 +11,7 @@ function soloDigitos($texto){
     }
     return true;
 }
-
+#Lee el fichero línea a línea y devuelve un array con el DNI en mayúsculas como clave y el nombre como valor. Si el fichero no existe o está vacío, devuelve un array vacío
 function cargarCandidatos($fichero){
     $a_candidatos=[];
     if (file_exists($fichero)) {
@@ -32,7 +33,7 @@ function cargarCandidatos($fichero){
     }
     return $a_candidatos;
 }
-
+#Devuelve true si ya hay una línea con ese DNI sin distinguir mayúsculas y false si no, o si el fichero no existe
 function tieneRecuento ($dni, $fichero){
     if (!file_exists($fichero)) {
         return false;
@@ -49,7 +50,7 @@ function tieneRecuento ($dni, $fichero){
     fclose($recuento);
     return false;
 }
-
+#Devuelve true si se ha escrito y false si no se ha podido abrir o escribir.
 function guardarRecuento ($dni, $alumnos, $profesores, $padres, $fichero){
 # si fopen falla, PHP además muestra un aviso en pantalla. para ocultarlo poner @
     $grecuento = @fopen($fichero, "a");
