@@ -1,4 +1,5 @@
 <?php
+#Formulario de recuento. Muestra un desplegable con los candidatos de candidatos.txt y un campo de votos por sector
 require "funciones1.php";
 require "funciones2.php";
 $candidatos = cargarCandidatos("candidatos.txt");
@@ -12,7 +13,7 @@ $candidatos = cargarCandidatos("candidatos.txt");
 </head>
 <body>
     <h1>Recuento de Votos</h1>
-
+<?php #Si no hay candidatos, no se muestra el formulario ?>
     <?php if (empty($candidatos)) { ?>
 
         <p>Todavía no hay candidatos registrados.</p>
@@ -25,7 +26,9 @@ $candidatos = cargarCandidatos("candidatos.txt");
                 <label for="dni">Candidato</label>
                 <select name="dni" id="dni">
                     <option value="">-- Elige un candidato --</option>
+<?php #Una opción por candidato: el valor enviado es el DNI y el texto es nombre y DNI?>
                     <?php foreach ($candidatos as $dni => $nombre) { ?>
+<?php #Todo texto que viene del fichero se escribe con e()?>
                         <option value="<?= e($dni) ?>"><?= e($nombre) ?> (<?= e($dni) ?>)</option>
                     <?php } ?>
                 </select>
