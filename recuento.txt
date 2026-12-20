@@ -1,0 +1,6 @@
+12345678Z;alumnos:120;profesores:15;padres:30 
+X1234567L;alumnos:20;profesores:10;padres:45 
+87654321X;alumnos:60;profesores:25;padres:20 
+11111111H;alumnos:70;profesores:5;padres:30 
+22222222J;alumnos:10;profesores:30;padres:5 
+Y1234567X;alumnos:0;profesores:0;padres:0
