@@ -42,4 +42,34 @@ if (file_exists($fichero)) {
 }
 return $totales;
 }
+
+#Busca los dos candidatos con más votos
+#Recibe el array de totales (clave = DNI, valor = votos)
+#Devuelve un array con el DNI del primero y el del segundo
+#Si no hay candidato con votos, esa posición vale ""
+function dosMasVotados($totales){
+#Al principio no hay primero ni segundo
+    $primero = "";
+    $votosPrimero = 0;
+    $segundo = "";
+    $votosSegundo = 0;
+#Se recorren los totales una sola vez
+    foreach ($totales as $dni => $votos) {
+        if ($votos > $votosPrimero) {
+            // el primero actual pasa a ser segundo
+            $segundo = $primero;
+            $votosSegundo = $votosPrimero;
+            // este candidato pasa a ser primero
+            $primero = $dni;
+            $votosPrimero = $votos;
+#Si solo supera al segundo, pasa a ser el segundo
+        } elseif ($votos > $votosSegundo) {
+            // este candidato pasa a ser segundo
+            $segundo = $dni;
+            $votosSegundo = $votos;
+        }
+    }
+#Con ">" (y no ">=") el empate lo gana el que aparece antes
+    return[$primero,$segundo];
+}
 ?>
